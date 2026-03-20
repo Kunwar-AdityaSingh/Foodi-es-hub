@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Foodie's Hub</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #fffaf5;
+    }
+
+    /* Header */
+    header {
+      background-color: #ff7043;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    /* Navbar */
+    nav {
+      background-color: #333;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff7043;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 50px;
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') no-repeat center/cover;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+    }
+
+    .hero p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    /* Food Section */
+    .food-section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .food-section h2 {
+      margin-bottom: 20px;
+      color: #ff7043;
+    }
+
+    .food-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .food-card {
+      background: white;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .food-card:hover {
+      transform: scale(1.05);
+    }
+
+    .food-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .food-card h3 {
+      padding: 10px;
+    }
+
+    .food-card p {
+      padding: 0 10px 15px;
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🍔 Foodie's Hub</h1>
+    <p>Your Favorite Food Destination</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Delicious Food, Delivered Fresh!</h1>
+    <p>Explore the best meals crafted just for you</p>
+  </div>
+
+  <!-- Food Section -->
+  <section class="food-section">
+    <h2>Popular Dishes</h2>
+
+    <div class="food-container">
+
+      <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+        <h3>Burger</h3>
+        <p>Juicy and delicious cheeseburger</p>
+      </div>
+
+      <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+        <h3>Pizza</h3>
+        <p>Cheesy pizza with fresh toppings</p>
+      </div>
+
+      <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1553621042-f6e147245754">
+        <h3>Pasta</h3>
+        <p>Creamy pasta with rich flavors</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Foodie's Hub | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
